@@ -1,1 +1,1 @@
-[domnli.github.io/domnli/unreal-blueprint-api](domnli.github.io/domnli/unreal-blueprint-api)
+[domnli.github.io/unreal-blueprint-api](domnli.github.io/unreal-blueprint-api)
